@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PourDex - Privacy Policy / 隐私政策</title>
+  <style>
+    body {
+      font-family: Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      background: #f7f7f7;
+      color: #222;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 24px;
+    }
+    h1 { font-size: 22px; }
+    h2 {
+      border-left: 4px solid #c98a2e;
+      padding-left: 10px;
+      margin-top: 24px;
+      font-size: 16px;
+    }
+    p, li { font-size: 14px; }
+    li { margin: 6px 0; }
+    a { color: #1c6bff; }
+    .en { color: #444; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>PourDex Privacy Policy / PourDex 隐私政策</h1>
+    <p><strong>Last updated: December 19, 2026 / 最后更新日期：2026-12-19</strong></p>
+
+    <h2>1. Scope and App Description / 适用范围与应用说明</h2>
+    <p>PourDex（包名：<code>com.hc.pourdex</code>）是一款全酒类 AI 拍照识别与集换式卡片图鉴应用，支持威士忌、葡萄酒、精酿啤酒、清酒、金酒、朗姆酒、龙舌兰等饮品的拍照识酒、3D 闪卡收藏、风味雷达分析、产区护照、评鉴笔记与云端酒窖备份。本政策说明 PourDex 如何收集、使用、存储、共享和保护您的信息，以及您可如何行使隐私权利。</p>
+    <p class="en">PourDex (package: <code>com.hc.pourdex</code>) is an AI-powered alcoholic beverage recognition and collectible card vault app supporting whisky, wine, craft beer, sake, gin, rum, tequila, and other drinks, featuring bottle scanning, 3D collectible cards, flavor radar charts, origin passports, tasting notes, and cloud cellar backup. This policy explains how PourDex collects, uses, stores, shares, and protects your information and how you can exercise your privacy rights.</p>
+    <p>您可以不登录账号直接以访客模式在本地使用基础功能；仅当您主动选择使用 Google 登录以同步云端酒窖时，我们才会关联您的 Google 账号基础资料。</p>
+    <p class="en">You may use core features locally in guest mode without signing in. We only associate your basic Google account profile when you voluntarily sign in with Google to back up and sync your cellar across devices.</p>
+
+    <h2>2. Information We Collect and Use / 信息收集与使用</h2>
+    <p>为了提供 AI 识酒、云端同步、额度管理、付费订阅、崩溃诊断与产品改进服务，本应用及其服务提供方可能处理以下信息：</p>
+    <p class="en">To provide AI bottle recognition, cloud synchronization, scan quota management, paid subscriptions, crash diagnostics, and product improvements, PourDex and its service providers may process:</p>
+    <ul>
+      <li>账号与登录信息（可选）：当您选择 Google 登录时，通过 Firebase Authentication 处理您的 Firebase 用户唯一标识（UID）、邮箱地址、显示名称及头像链接；未登录访客仅使用本地随机生成的设备安装标识符（<code>X-Device-Id</code>）用于服务端免费扫描配额计数。<br />Account and sign-in information (optional): When you sign in with Google via Firebase Authentication, we process your Firebase UID, email address, display name, and profile photo URL. Signed-out guests are identified only by a locally generated installation ID (<code>X-Device-Id</code>) to manage free scan quotas on the server.</li>
+      <li>酒瓶照片与识别内容：您通过相机拍摄或从相册主动选取的酒瓶、酒罐或酒标图片，以及由此生成的藏酒卡片元数据、提取出的透明背景酒瓶抠图、个人评鉴笔记和星级评分。<br />Beverage photos and cellar content: Bottle, can, or label photos you capture with the camera or select from your gallery, along with generated card metadata, extracted bottle cutout images, personal tasting notes, and star ratings.</li>
+      <li>额度与交易状态：您的免费扫描剩余次数、激励广告奖励次数、会员订阅或扫码包权益状态（如适用，由 Google Play 结算系统处理实际付款）。<br />Quota and entitlement status: Remaining free scans, rewarded ad bonus scans, and Pro subscription or scan-pack entitlement status (actual payments, where applicable, are processed by Google Play Billing).</li>
+      <li>应用使用、崩溃与诊断数据：通过 Firebase Analytics 和 Firebase Crashlytics 收集的页面访问、功能交互、应用实例标识、崩溃堆栈日志、设备型号、系统版本、应用版本和语言设置。<br />App usage, crash, and diagnostics data: Screen views, feature interactions, app instance identifiers, crash stack traces, device model, OS and app versions, and language settings collected via Firebase Analytics and Firebase Crashlytics.</li>
+      <li>网络与安全技术信息：请求时间戳、IP 地址（用于接口限流与防滥用）以及在启用广告时的广告标识符与大致位置（由 IP 推断）。PourDex 不请求精确定位权限。<br />Network and security technical data: Request timestamps, IP addresses (for rate limiting and abuse prevention), and, where advertising is enabled, advertising identifiers and approximate location inferred from IP. PourDex does not request precise location permission.</li>
+    </ul>
+
+    <h2>3. Camera, Photos, and AI Processing / 相机、照片与 AI 数据处理</h2>
+    <p>当您使用拍照识酒或相册导入功能时，数据处理分为端侧与云端两个阶段：</p>
+    <p class="en">When you scan a bottle or import a photo from your gallery, processing happens in two stages:</p>
+    <ul>
+      <li>端侧本地处理：画面亮度检测与酒瓶主体抠图通过 Google ML Kit Subject Segmentation 完全在您的设备本地完成。<br />On-device processing: Frame quality checks and bottle subject cutout extraction run locally on your device using Google ML Kit Subject Segmentation.</li>
+      <li>云端 AI 识别：压缩后的照片与您的设备语言偏好将通过 HTTPS 加密发送至 PourDex 服务器（<code>pourdex.fornan.top</code>）及第三方多模态 AI 视觉服务提供方，仅用于识别酒款信息并返回对应语言的风味、估值与介绍。原始扫码照片仅在实时识别期间于内存处理，识别完成后不会留存在服务器。<br />Cloud AI recognition: A resized photo and your device language preference are transmitted over HTTPS to PourDex servers (<code>pourdex.fornan.top</code>) and a third-party multimodal AI vision provider solely to identify the beverage and return localized tasting notes, flavor axes, and estimates. Raw scan photos are processed transiently for recognition and are not retained on our server afterward.</li>
+      <li>云端酒窖同步（仅限已登录 Google 用户）：登录 Google 后，您的藏酒卡片信息、评鉴笔记以及经压缩的酒瓶抠图图片将加密传输并存储于 PourDex 服务器，以便在更换设备或重装应用后恢复收藏。<br />Cloud cellar sync (Google signed-in users only): When signed in with Google, your collectible card data, tasting notes, and compressed bottle cutout images are transmitted over HTTPS and stored on PourDex servers so you can restore your collection across devices.</li>
+    </ul>
+    <p>请勿拍摄或上传包含个人敏感信息、身份证件、银行卡、人脸或他人隐私的照片。AI 生成的结果可能存在误差，仅供参考。</p>
+    <p class="en">Please avoid photographing or uploading sensitive personal information, identity documents, payment cards, faces, or private third-party content. AI-generated results may be inaccurate and are provided for reference only.</p>
+
+    <h2>4. In-App Purchases and Subscriptions / 应用内购买与订阅</h2>
+    <p>PourDex 提供免费扫描额度，并可能提供 Pro 会员订阅（月度/年度）或单次扫码次数包。所有付费交易均通过 Google Play 结算系统（Google Play Billing）完成。PourDex 不会收集、接触或存储您的银行卡号、支付密码或账单敏感信息，仅保存用于校验和恢复权益的订单令牌与会员状态。</p>
+    <p class="en">PourDex offers free scan quotas and may offer Pro subscriptions (monthly/annual) or consumable scan packs. All payments are processed by Google Play Billing. PourDex does not collect, access, or store your full payment card numbers or billing credentials, and only retains purchase tokens and entitlement status necessary to verify and restore your benefits.</p>
+
+    <h2>5. Advertising Services / 广告服务</h2>
+    <p>为支持免费用户获取额外扫描次数，PourDex 可能集成 Google Mobile Ads SDK（AdMob）展示用户主动触发的激励视频广告。Google 及其广告合作伙伴可能处理广告标识符、IP 地址和大致位置、设备与应用信息、诊断信息以及广告展示与互动数据，用于广告投放、频次控制、反欺诈和效果衡量。</p>
+    <p class="en">To allow free users to earn bonus scans, PourDex may integrate the Google Mobile Ads SDK (AdMob) to display opt-in rewarded video advertisements. Google and its advertising partners may process advertising identifiers, IP address and approximate location, device and app information, diagnostics, and ad impression and interaction data to deliver ads, cap frequency, prevent fraud, and measure performance.</p>
+    <p>您的酒瓶照片、收藏列表和评鉴笔记绝不会被发送给广告网络用于广告定向。在法律要求的地区，本应用将通过 Google User Messaging Platform（UMP）展示隐私同意或选择表单，您可随时调整或撤回广告隐私偏好。</p>
+    <p class="en">Your bottle photos, cellar collection, and tasting notes are never sent to advertising networks for ad targeting. Where required by law, PourDex presents a privacy consent or choice form via Google User Messaging Platform (UMP), allowing you to review or withdraw your advertising preferences at any time.</p>
+
+    <h2>6. Analytics and Crash Reporting / 分析与崩溃诊断</h2>
+    <p>PourDex 使用 Firebase Analytics 了解整体功能使用情况，并使用 Firebase Crashlytics 收集应用崩溃堆栈与设备环境信息，以便及时排查故障、提升识别和渲染稳定性。</p>
+    <p class="en">PourDex uses Firebase Analytics to understand aggregated feature usage and Firebase Crashlytics to collect crash stack traces and device diagnostics so we can fix bugs and improve app stability.</p>
+
+    <h2>7. Permissions and Local Data / 权限与本地数据</h2>
+    <ul>
+      <li>相机权限（<code>CAMERA</code>）：仅在您打开扫描界面拍摄酒瓶或酒标时使用。<br />Camera permission (<code>CAMERA</code>): Used only when you open the scanner to photograph a bottle or label.</li>
+      <li>系统相册选择器：仅读取您手动单选导入的酒瓶照片，不申请全盘媒体库访问权限。<br />System Photo Picker: Reads only the specific photo you explicitly choose to import, without requesting broad storage access.</li>
+      <li>网络权限（<code>INTERNET</code>）：用于 AI 识酒、Google 登录、云端同步、额度校验、支付验证、崩溃统计与广告加载。<br />Internet permission (<code>INTERNET</code>): Used for AI recognition, Google Sign-In, cloud sync, quota checks, purchase verification, diagnostics, and ads.</li>
+      <li>运动传感器（陀螺仪）与振动权限：仅在设备本地用于 3D 全息闪卡倾角交互与开卡触觉反馈，相关传感器数据不会上传或保存。<br />Motion sensors (gyroscope) and vibration: Used strictly on-device for 3D holographic card tilt effects and tactile feedback; sensor readings are never transmitted or stored.</li>
+    </ul>
+    <p>本应用不申请通讯录、短信、通话记录、麦克风或精确定位权限。您的酒窖数据库与本地抠图缓存保存在设备应用私有目录中，清除应用数据或卸载应用将移除本地数据。</p>
+    <p class="en">PourDex does not request contacts, SMS, call logs, microphone, or precise location permissions. Your local cellar database and cutout cache are stored in app-private storage and are removed when app data is cleared or the app is uninstalled.</p>
+
+    <h2>8. Third-Party Services / 第三方服务</h2>
+    <p>本应用使用或可能使用以下第三方服务：</p>
+    <p class="en">PourDex uses or may use the following third-party services:</p>
+    <ul>
+      <li>Firebase Authentication（Google Sign-In）：账号登录与身份校验。</li>
+      <li>Firebase Analytics &amp; Firebase Crashlytics：使用统计与崩溃诊断。</li>
+      <li>Google ML Kit：端侧本地主体抠图。</li>
+      <li>Google Play Billing：应用内订阅与扫描包支付结算。</li>
+      <li>Google Mobile Ads（AdMob）与 UMP：可选激励广告与隐私同意管理。</li>
+      <li>第三方多模态 AI 视觉服务：在服务器代理下完成酒瓶图像识别与多语言评鉴生成。</li>
+    </ul>
+    <p class="en">These services support authentication, analytics, crash diagnostics, on-device segmentation, billing, optional rewarded advertising, consent management, and AI visual recognition.</p>
+    <p>Google 隐私政策：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+    <p>Google 如何使用来自合作伙伴的数据：<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></p>
+
+    <h2>9. Sharing, Sale, and Disclosure / 数据共享、出售与披露</h2>
+    <p>PourDex 不会以金钱为对价出售用户的个人数据。我们仅在提供 AI 识别、登录校验、云端备份、支付结算、崩溃诊断、广告服务或安全防滥用所必需的范围内向服务提供方传输必要信息，或在法律法规要求、保障安全及业务重组时依法披露。</p>
+    <p class="en">PourDex does not sell personal data for monetary consideration. We share necessary information with service providers strictly to deliver AI recognition, authentication, cloud backup, billing, crash diagnostics, advertising, and security, or disclose it where required by law, safety protection, or a business reorganization.</p>
+    <p>根据部分美国州法律，使用广告标识符进行个性化或跨情境行为广告可能被视为“出售”“共享”或“定向广告”。适用用户可通过隐私同意选项或设备广告设置行使退出权。</p>
+    <p class="en">Under certain U.S. state laws, using advertising identifiers for personalized or cross-context behavioral advertising may be considered a sale, sharing, or targeted advertising. Eligible users may opt out via privacy options or Android device advertising settings.</p>
+
+    <h2>10. EEA, UK, and Switzerland Privacy Rights / 欧洲经济区、英国和瑞士用户权利</h2>
+    <p>在 GDPR、英国 GDPR 或类似法律适用时，我们基于履行服务合同、合法利益（保障服务安全、防刷限流、修复崩溃与改进产品）、法律义务或您的明确同意处理数据。您依法享有访问、更正、删除、限制或反对处理、数据可携带、撤回同意及向当地监管机构投诉的权利。</p>
+    <p class="en">Where GDPR, UK GDPR, or similar laws apply, we process data based on performance of the contract, legitimate interests (service security, anti-abuse, crash fixing, and product improvement), legal obligations, or your consent. Depending on applicable law, you may have rights to access, correct, delete, restrict or object to processing, data portability, withdraw consent, and lodge a complaint with a supervisory authority.</p>
+
+    <h2>11. U.S. State Privacy Rights / 美国州级隐私权</h2>
+    <p>加利福尼亚州及其他适用州的居民依法享有知情权、访问权、更正权、删除权、数据可携带权、退出个人数据出售/共享/定向广告的权利，以及不因行使隐私权而受到歧视的权利。您可通过应用内功能或本政策末尾的联系邮箱提交相关请求。</p>
+    <p class="en">Residents of California and other applicable U.S. states may have rights to know, access, correct, or delete personal information, obtain a portable copy, opt out of sale, sharing, or targeted advertising, and not be discriminated against for exercising privacy rights. You may exercise these rights inside the app or by emailing us below.</p>
+
+    <h2>12. Account Deletion, Retention, and Controls / 账号删除、数据保存与用户控制</h2>
+    <p>我们仅在为您提供云端酒窖服务、维护配额与履行法律义务所需期间保存数据。</p>
+    <p class="en">We retain your data only as long as necessary to provide cloud cellar services, maintain quota integrity, and meet legal obligations.</p>
+    <ul>
+      <li><strong>应用内一键彻底删除云端账号数据</strong>：在应用内进入「图鉴（Dex）」→ 点击右上角「设置（⚙️）」→ 点击「注销账号并清除云端数据（Delete Account &amp; Cloud Data）」。确认后，服务器将立即永久删除您的账号记录、全部同步藏酒卡片、评鉴笔记以及已上传的酒瓶抠图文件，并同步清空本地已扫描卡片。<br /><strong>One-tap in-app deletion:</strong> Open <em>Dex</em> → tap <em>Settings (⚙️)</em> → tap <em>Delete Account &amp; Cloud Data</em>. Upon confirmation, our server immediately and permanently deletes your account record, all synced beverage cards, tasting notes, and uploaded cutout images, and clears locally scanned cards.</li>
+      <li><strong>通过邮件申请删除</strong>：即使您已卸载应用，也可以发送邮件至 <a href="mailto:dannyhcnice@gmail.com">dannyhcnice@gmail.com</a>（注明您登录用的 Google 邮箱），我们将在核验身份后的合理期限内完成云端数据删除。<br /><strong>Email deletion request:</strong> Even if you have uninstalled the app, you may email <a href="mailto:dannyhcnice@gmail.com">dannyhcnice@gmail.com</a> with your Google sign-in email address to request deletion of your cloud data.</li>
+      <li>您还可以随时在 Android 系统设置中撤销相机权限、重置/删除广告 ID 或管理 Google Play 订阅。<br />You may also revoke camera permission, reset or delete your Android advertising ID, or manage Google Play subscriptions at any time in system settings.</li>
+    </ul>
+
+    <h2>13. Security and International Transfers / 数据安全与跨境传输</h2>
+    <p>我们采用全链路 HTTPS 传输加密、Firebase ID Token 非对称签名校验、访问隔离与限流保护等合理安全措施，但互联网传输与电子存储无法保证绝对安全。您的识别请求及云端数据可能会由位于美国或其他国家/地区的服务器、Google/Firebase 及 AI 服务提供方处理；在法律要求时，相关提供方采用标准合同条款或其他合法跨境机制。</p>
+    <p class="en">We implement reasonable safeguards including HTTPS encryption in transit, asymmetric Firebase ID token verification, per-user access isolation, and rate limiting, though no internet transmission or electronic storage is completely secure. Your recognition requests and cloud data may be processed on servers or by Google/Firebase and AI providers located in the United States or other countries, using standard contractual clauses or other lawful transfer mechanisms where required.</p>
+
+    <h2>14. Age Requirement and Children's Privacy / 法定饮酒年龄与儿童隐私</h2>
+    <p>PourDex 涉及酒精饮品图鉴与品鉴信息，<strong>不面向 13 岁以下儿童，且仅限达到所在国家或地区法定饮酒年龄的成年人使用</strong>（例如 18 岁或 21 岁以上，以当地法律为准）。本应用不销售、不配送亦不促成任何酒精饮品交易，并倡导理性饮酒。如果我们发现无意间收集了未成年人的个人信息，将尽快采取措施删除相关数据。</p>
+    <p class="en">PourDex features alcoholic beverage cataloging and tasting information. <strong>It is not intended for children under 13 and is intended strictly for adults of legal drinking age in their country or region</strong> (e.g., 18+ or 21+ depending on local law). PourDex does not sell, deliver, or facilitate the purchase of alcohol, and encourages responsible enjoyment. If we learn that we have inadvertently collected personal information from an underage user, we will promptly delete it.</p>
+
+    <h2>15. AI &amp; Valuation Disclaimer / AI 与估值免责声明</h2>
+    <p>PourDex 提供的酒款识别结果、稀有度评级、参考市场估值（USD）、酒精度、风味雷达和品酒摘要均由 AI 自动生成，仅用于个人收藏记录与娱乐参考，不构成真伪鉴定、金融投资建议、交易报价或医疗健康建议。</p>
+    <p class="en">Beverage identifications, rarity tiers, estimated retail/market valuations (USD), ABV figures, flavor profiles, and tasting summaries in PourDex are AI-generated estimates for personal collection and entertainment purposes only. They do not constitute authentication, financial or investment advice, appraisal guarantees, or medical/health advice.</p>
+
+    <h2>16. Policy Updates / 政策更新</h2>
+    <p>我们可能因新增功能（如付费订阅、广告或合规要求变化）而更新本政策。更新后的版本将发布在本页面并标明最新更新日期；如有重大变更，我们将通过应用内提示或其他适当方式通知您。</p>
+    <p class="en">We may update this policy as features (such as subscriptions, advertising, or legal requirements) evolve. Updated versions will be posted on this page with a revised date, and material changes may be communicated via an in-app notice or another appropriate method.</p>
+
+    <h2>17. Contact Us / 联系我们</h2>
+    <p>如对本政策有疑问，或需要提交数据访问、更正、删除或其他隐私权请求，请联系：<a href="mailto:dannyhcnice@gmail.com">dannyhcnice@gmail.com</a></p>
+    <p class="en">For questions or requests regarding privacy, data access, correction, or account deletion, please contact: <a href="mailto:dannyhcnice@gmail.com">dannyhcnice@gmail.com</a></p>
+  </div>
+</body>
+</html>
